@@ -31,6 +31,11 @@
 /tmp/
 .elixir_ls
 
+# Not used by the Phoenix release; workers may contain local .dev.vars.
+/.kamal/
+/workers/
+/.env*
+
 # Mix artifacts
 /_build/
 /deps/
