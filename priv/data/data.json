@@ -335,6 +335,10 @@
       {
         "date": "2026-11-25",
         "amount": 1000
+      },
+      {
+        "date": "2026-12-06",
+        "amount": 100
       }
     ],
     "currencyCode": "USD"
