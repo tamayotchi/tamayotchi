@@ -344,6 +344,10 @@
         "date": "2026-12-31",
         "amount": 26116,
         "isYearEndValue": true
+      },
+      {
+        "date": "2027-01-01",
+        "amount": 1000
       }
     ],
     "currencyCode": "USD"
@@ -502,4 +506,3 @@
     "currencyCode": "COP"
   }
 }
-
